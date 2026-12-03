@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">QuickMonero</h1>
-
+Improve repository documentation and project description
 <p align="center">
   <strong>A community-driven Monero wallet for Windows.</strong>
 </p>
